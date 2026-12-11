@@ -1,4 +1,4 @@
-| **Pandas Basics** | [Clean Data][pandas-clean] | [Tidy Data][pandas-tidy] | [Filtering, Finding, and Grouping][pandas-filter-find-group] | [Networks][pandas-networks] |
+https://github.com/RichardFreedman/MelbourneWorkshops| **Pandas Basics** | [Clean Data][pandas-clean] | [Tidy Data][pandas-tidy] | [Filtering, Finding, and Grouping][pandas-filter-find-group] | [Networks][pandas-networks] |
 |--------|--------|--------|--------|-------|
 
 # Pandas: Basics
