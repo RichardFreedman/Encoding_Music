@@ -322,10 +322,6 @@ Quarto renders your Notebook as a 'stand-alone' HTML file, including all markdow
 
 But before you 'render' with Quarto, make sure all the outputs are as you expect.  
 
-* **Restart the Kernel**.  This is important, as it will clear out all memory and other state from previous runs, and ensure that you are starting fresh.
-* **Run all the cells**, from top to bottom.
-* **`Save` your Notebook!!**  This ensures that Quarto will render all the output.
-
 When you are ready to 'render', follow these steps:
 
 * Under the `File` menu in JupyterLab, start `New Launcher`:
@@ -338,7 +334,9 @@ When you are ready to 'render', follow these steps:
 
 * At the `command prompt`, type the following text (edited to match the name of your notebook!)
 
-`quarto render My_Notebook.ipynb`
+`quarto render My_Notebook.ipynb --execute`
+
+Note that the `--execute` flag will ensure that all cells are run, from top to bottom, thus rendering all visualizations for the output.
 
 * Double check before clicking enter that you:
 	* Included the raw cell at the top
