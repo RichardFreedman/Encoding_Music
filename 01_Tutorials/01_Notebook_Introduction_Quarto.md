@@ -106,6 +106,8 @@ As displayed:
 
 <br>
 
+## Built-in Markdown Guide
+
 You can also find a link to a Markdown Guide built right into the Notebook!  Look under the **Help** menu in the Jupyterlab browser:
 
 
@@ -154,7 +156,7 @@ Select Side by Side:
 If your Notebook becomes unresponsive, or you are simply stuck in some other way, one solution is to **Restart the Kernel** and begin again from the top.  Look for the **Kernel** menu or function.
 
 
-## Syntax Completion and Help
+## Syntax Completion and Help:  Use the TAB key!
 
 JupyterLab really cannot compare with the power of VSCode and other Integrated Development Environments when it comes to highlighting Python syntax and anticipating problems in your code.  But it does have a **Tab Syntax Completion and Documentation** system that you will find helpful.  
 
@@ -169,7 +171,7 @@ While the Tab Syntax tool is active, you will also see a full description of the
 
 <br>
 
-## Debugging and Inspecting Variables
+## Debugging and Inspecting Variables via View menu or "Bug" icon
 
 JupyterLab has a built-in system for debugging your code.  It cannot quite compare with the power of VS Code.  But it does offer some good features
 
@@ -211,7 +213,7 @@ In the case of this `groupby` operation, for instance, it seemed useful to look 
 
 ## Viewing and Saving Charts and Graphics
 
-Normally, in the Encoding Music version and your local Anaconda Jupyter, all charts, graphs, and notation should render directly in the output cells for each code block. Certain complex networks will be saved as separate HTML files in your working folder, and can be viewed as a separate tab in your JupyterLab interface.
+Normally, in the Encoding Music version and your local **Miniconda** version Jupyter, all charts, graphs, and notation should render directly in the output cells for each code block. Certain complex networks will be saved as separate HTML files in your working folder, and can be viewed as a separate tab in your JupyterLab interface.
 
 In a local VS-Code version of the notebook, you might find that graphs and charts are saved to your working folder (at the left) as `.png` or `.html` files.  You will need to open these in a browser or other viewer.
 
@@ -221,7 +223,7 @@ In the **Encoding Music** hub version of Jupyter, `right-click` on output of the
 
 ![Alt text](<images/nb 19.png>)
 
-In a local **Anaconda VS-Code** put your cursor in the output area of the cell (near the image).  You will then see three icons--the one on the right is to "Save" the image.  Follow the dialogue to name and save the PNG file, then use it some other document.
+In a local **VS Code** put your cursor in the output area of the cell (near the image).  You will then see three icons--the one on the right is to "Save" the image.  Follow the dialogue to name and save the PNG file, then use it some other document.
 
 ![Alt text](<images/nb 20.png>)
 
@@ -259,13 +261,13 @@ In the **Encoding Music** hub version of Jupyter, `right-click` on the NB file, 
 
 ![Alt text](<images/nb 12.png>)
 
-### Download ipynb File from Your Local Anaconda Installation
+### Download ipynb File from Your Local Miniconda Installation
 
-If you are running notebooks **locally in Anaconda Jupyter**, then `File>DownloadAs>Notebook`:
+If you are running notebooks **locally in Miniconda with VS Code**, then `File>DownloadAs>Notebook`:
 
 ![Alt text](<images/nb 13.png>)
 
-In a local **Anaconda VS-Code** you can simply find the ipynb file on your computer and copy or share it from there.
+In a local **Miniconda Anaconda VS-Code** you can simply find the ipynb file on your computer and copy or share it from there.
 
 ## Export and Publish with Quarto
 

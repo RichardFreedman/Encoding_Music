@@ -1,10 +1,14 @@
 # Encoding Music:  Running Notebooks and Code on Your Own Machine
 
-It's certainly possible to do all assignments via the class [Jupyter Hub](https:encodingmusic.crimproject.org) using your assigned login
+It's certainly possible to do all assignments via the class [Jupyter Hub](https://encodingmusic.crimproject.org) using your assigned login
 
 But it is also possible to run all our notebooks (and also develop your own ideas) on your own computer.  The steps detailed below will show you how.
 
 ## Anaconda Navigator, VS Code, and All the Rest
+
+Note that the full version of Anaconda includes dozens of different useful programs (VS Code, R, etc).  But it is VERY LARGE, and can be slow to update.
+
+Consider installing Miniconda instead.  See the [Miniconda Tutorial](02b_Conda_Mini_VS_Code_Jupyter.md)
 
 ### Install Anaconda Navigator
 
