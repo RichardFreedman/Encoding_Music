@@ -152,6 +152,7 @@ In the case of lists, we often need to:
 * Find particular **items by their index** (= position in the list): `my_list[0]` (remember that the index of first position is always "0").  The last item in a list is `my_list[-1]` (a "negative index" counts back from the end, starting with "-1").
 * Find the **index (= position)** of a particular item: `my_list.index(item_name)`.  This will return a value, rather than the item in question.
 * **Sort** the list: ``my_list.sort()``, or in reverse alphabetical order: ``my_list.sort(reverse = True)``
+* perform **logical tests** on the items in your list.  See below for details!
 
 **Note** that there are many other ways to work with lists, including methods for find a **range** of items ("the first 10 items", "every other item", "all but the first and last items").
 
@@ -194,8 +195,11 @@ Need to build a dictionary for a mapping function in Pandas?  Here is a way to d
 
 
 ```python
+# a list of items that you want as the keys
 my_keys = ["artist_first_name", "artist_last_name", "work_title", "work_genre", "date", "first_performance_place"]
+# creates a dictionary, from these, but leaves the values as None
 my_dict = dict.fromkeys(my_keys)
+# now print the dictionary:  in the next step you could copy this, then fill in the values!
 print(my_dict)
 
 {'artist_first_name': None, 'artist_last_name': None, 'work_title': None, 'work_genre': None, 'date': None, 'first_performance_place': None}
@@ -203,6 +207,7 @@ print(my_dict)
 
 Now you could take that dictionary and fill in the values as needed.
 
+### List of Dictionaries
 
 Sometimes you will encounter a **List of Dictionaries**:
 
@@ -268,6 +273,8 @@ for work in list_work_dicts:
 # the output:
 Aïda was first performed in 1871.
 ```
+
+### Nested Dictionaries
 
 **Nested Dictionaries** are ones in which one dictionary contains another.  These can be much more complex to work with.
 
@@ -369,11 +376,11 @@ Depending on the length of your csv, the output of the print statement might be 
 ---
 
 
-## "If" Statements
+## Logical Tests
 
 "If" statements allow you to perform **logical tests** on your data, such as:
 
-```
+```python
 Equals: a == b
 Not Equals: a != b
 Less than: a < b
@@ -383,7 +390,7 @@ Greater than or equal to: a >= b
 ```
 Examples in "if" statement:
 
-```
+```python
 if item_value > 10:
   print("high value")
 elif item_value > 5:
@@ -412,7 +419,7 @@ More about "if" statements [here](https://www.w3schools.com/python/python_condit
 
 **"if"** statement **within a "for"** loop:
 
-```
+```python
 genres =  ["Blues", "Gospel", "Country", "Hip-Hop"] 
 for genre in genres:
   if genre.startswith("B"):
@@ -422,7 +429,7 @@ for genre in genres:
 
 or to all those that do _not_ satisfy the condition:
 
-```
+```python
 genres =  ["Blues", "Gospel", "Country", "Hip-Hop"] 
 for genre in genres:
   if genre.startswith("B"):
@@ -433,7 +440,7 @@ for genre in genres:
 
 Note that **list comprehension** allows you work with lists without the need to create separate **for** loops.  For example:
 
-```
+```python
 b_list = [x for x in genres if x.startswith("B")]
 ```
 
@@ -446,7 +453,7 @@ It's not hard to create a test that will search through a list of dictionaries, 
 
 Create the dictionaries from a csv:
 
-```
+```python
 import csv
 
 with open('sample.csv', 'r') as data:
@@ -458,7 +465,7 @@ print(list_of_dict[0])
 
 Filter it for the percentage threshold.  Note that since the value for percentage in the original CSV (and dictionary) is a `string`, we must *evaluate that string as a float* in order use `>` as a comparator to make the test:
 
-```
+```python
 for item in list_of_dict:
     if float(item['Percentage']) > 80:
         print(item)
