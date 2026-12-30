@@ -81,7 +81,9 @@ features = ['danceability', 'energy', 'valence', 'acousticness', 'speechiness', 
 
 ## Bar Charts
 
-Bar charts compare a **number across categories**. Their bars can be vertical or horizontal. Learn more at [Plotly Express](https://plotly.com/python/bar-charts/).
+Bar charts compare a **number across categories**. Their bars can be vertical or horizontal.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/bar-charts/).
 
 ### Simple Bar Chart
 
@@ -164,7 +166,9 @@ fig.show()
 
 ## Line Charts
 
-Line charts show **change over an ordered axis**, usually time. Learn more at [Plotly Express](https://plotly.com/python/line-charts/).
+Line charts show **change over an ordered axis**, usually time.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/line-charts/).
 
 Plotly Express likes **long** data for multiple lines, so we `melt` the yearly averages (see [Pandas: Tidy Data][pandas-tidy]): one row per year × feature. We leave out the two late *Anthology* songs (dated 1977 and 1980), which would stretch the time axis.
 
@@ -251,7 +255,9 @@ These show the **distribution** of a single numeric variable: where values clust
 
 ### Histograms
 
-A histogram is a series of adjacent bars (bins), each showing how many values fall within an interval. Learn more at [Plotly Express](https://plotly.com/python/histograms/). How energetic are Beatles songs?
+A histogram is a series of adjacent bars (bins), each showing how many values fall within an interval. How energetic are Beatles songs?
+
+Read the [Plotly Express Documentation](https://plotly.com/python/histograms/).
 
 <details><summary>Code: Histogram</summary>
 
@@ -288,7 +294,9 @@ fig.show()
 
 ### Box Plots
 
-A box shows the median (middle line), the middle 50% of songs (the box), and the range (whiskers). `points='all'` also draws each song; in a notebook, hover to see which one. Learn more at [Plotly Express](https://plotly.com/python/box-plots/).
+A box shows the median (middle line), the middle 50% of songs (the box), and the range (whiskers). `points='all'` also draws each song; in a notebook, hover to see which one.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/box-plots/).
 
 <details><summary>Code: Box Plot</summary>
 
@@ -315,7 +323,9 @@ fig.show()
 
 ## Scatter and Bubble Plots
 
-Scatter plots show the **relationship between two numeric variables**, one dot per song. They are useful for spotting patterns, trends, and outliers. Learn more at [Plotly Express](https://plotly.com/python/line-and-scatter/).
+Scatter plots show the **relationship between two numeric variables**, one dot per song. They are useful for spotting patterns, trends, and outliers.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/line-and-scatter/).
 
 ### Simple Scatter Plot
 
@@ -447,7 +457,9 @@ fig.show()
 
 ## Heatmaps and Correlation
 
-Heatmaps use color intensity to show values in a **grid**. Learn more at [Plotly Express](https://plotly.com/python/heatmaps/).
+Heatmaps use color intensity to show values in a **grid**.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/heatmaps/).
 
 ### Correlation Heatmap
 
@@ -472,7 +484,9 @@ fig.show()
 
 ### Scatter Matrix
 
-Another way to look at correlations is `px.scatter_matrix()`, which draws a small scatter plot for every pair of the variables you choose. Here we compare two albums. Learn more at [Plotly Express](https://plotly.com/python/splom/).
+Another way to look at correlations is `px.scatter_matrix()`, which draws a small scatter plot for every pair of the variables you choose. Here we compare two albums.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/splom/).
 
 We work with *wide* data: one row per song, one column per feature.
 
@@ -626,7 +640,9 @@ fig.show()
 
 ## Radar (Polar) Charts
 
-Radar (or polar) charts place several variables around a central point: the distance from the center shows the strength of each feature, giving each song or group a "shape." There are many types of polar charts in Plotly Express; here we use `px.line_polar()`. Learn more at [Plotly Express](https://plotly.com/python/radar-chart/).
+Radar (or polar) charts place several variables around a central point: the distance from the center shows the strength of each feature, giving each song or group a "shape." There are many types of polar charts in Plotly Express; here we use `px.line_polar()`.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/radar-chart/).
 
 `px.line_polar()` needs **long** data: one row per song (or group) × feature. The Pandas `melt` method turns our *wide* data (one column per feature) into exactly that. For example, the songs on *Rubber Soul*:
 
@@ -753,7 +769,9 @@ fig.show()
 
 ## Sankey Charts
 
-Sankey charts show **flows** between categories. In this example we show how the songs on two albums "flow" into low, medium, and high danceability. Learn more at [Plotly](https://plotly.com/python/sankey-diagram/).
+Sankey charts show **flows** between categories. In this example we show how the songs on two albums "flow" into low, medium, and high danceability.
+
+Read the [Plotly Documentation](https://plotly.com/python/sankey-diagram/).
 
 First, we turn the Spotify `danceability` scores into three categories with `pd.qcut` (see [Pandas: Filtering, Finding, and Grouping][pandas-filter-find-group]):
 
@@ -821,7 +839,9 @@ In Plotly Express there are many ways to change the size of a chart, give it a t
 
 ### Adjusting the Size of the Chart
 
-In a notebook, a chart stretches to the width of the window, which can make it hard to read. Set the size with `fig.update_layout(width=x, height=y)` just before `fig.show()`. The values are in pixels: 800 × 600 is a good place to start. You can also pass `width=` and `height=` when you create the chart, as in the trend line example above. Learn more at [Plotly Express](https://plotly.com/python/setting-graph-size/).
+In a notebook, a chart stretches to the width of the window, which can make it hard to read. Set the size with `fig.update_layout(width=x, height=y)` just before `fig.show()`. The values are in pixels: 800 × 600 is a good place to start. You can also pass `width=` and `height=` when you create the chart, as in the trend line example above.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/setting-graph-size/).
 
 <details><summary>Code: Adjusting Size</summary>
 
@@ -850,9 +870,11 @@ fig.show()
 
 There are three ways to choose colors for categories:
 
-* `color_discrete_sequence=` picks an overall palette, such as `px.colors.qualitative.Pastel` or `px.colors.qualitative.Safe` (a palette designed to be readable by people with color-vision differences). See all of them with `px.colors.qualitative.swatches()`. Learn more at [Plotly Express](https://plotly.com/python/discrete-color/).
+* `color_discrete_sequence=` picks an overall palette, such as `px.colors.qualitative.Pastel` or `px.colors.qualitative.Safe` (a palette designed to be readable by people with color-vision differences). See all of them with `px.colors.qualitative.swatches()`.
 * `color_discrete_map=` fixes a color for each category, as our `songwriter_colors` do.
-* `color_continuous_scale=` sets a scale for numbers, such as `'Blues'` (for amounts) or `'RdBu_r'` (for values above and below zero). Learn more at [Plotly Express](https://plotly.com/python/colorscales/).
+* `color_continuous_scale=` sets a scale for numbers, such as `'Blues'` (for amounts) or `'RdBu_r'` (for values above and below zero).
+
+Read the Plotly Express Documentation on [discrete colors](https://plotly.com/python/discrete-color/) and [continuous color scales](https://plotly.com/python/colorscales/).
 
 Here is the stacked bar chart from above, with the Pastel palette:
 
@@ -875,7 +897,9 @@ fig.show()
 
 ### Axis Scaling: Linear or Logarithmic?
 
-Normally numerical values are shown on a linear scale. But it's possible to use logarithmic scales, too. To use a logarithmic scale on the y axis, for instance, pass `log_y=True` when you create the chart. Learn more at [Plotly Express](https://plotly.com/python/log-plot/).
+Normally numerical values are shown on a linear scale. But it's possible to use logarithmic scales, too. To use a logarithmic scale on the y axis, for instance, pass `log_y=True` when you create the chart.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/log-plot/).
 
 <details><summary>Code: Logarithmic Axis</summary>
 
@@ -893,7 +917,9 @@ You can also **reverse** an axis with `fig.update_xaxes(autorange='reversed')`, 
 
 ### Adding Titles
 
-Give a chart an overall title with `title=` when you create it, or later with `fig.update_layout(title_text="My Chart's Title")`. You can also set the x and y axis titles. Learn more at [Plotly Express](https://plotly.com/python/figure-labels/).
+Give a chart an overall title with `title=` when you create it, or later with `fig.update_layout(title_text="My Chart's Title")`. You can also set the x and y axis titles.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/figure-labels/).
 
 <details><summary>Code: Adding Titles</summary>
 
@@ -921,7 +947,9 @@ fig.show()
 
 ### Labels and Legends
 
-When you pass `color=`, each category gets its own color, explained in a **legend** at the side of the chart. `labels=` replaces column names with readable ones, in the axis titles and the legend. You can move the legend with `fig.update_layout(legend=...)`. Learn more at [Plotly Express](https://plotly.com/python/legend/).
+When you pass `color=`, each category gets its own color, explained in a **legend** at the side of the chart. `labels=` replaces column names with readable ones, in the axis titles and the legend. You can move the legend with `fig.update_layout(legend=...)`.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/legend/).
 
 <details><summary>Code: Labels and Legends</summary>
 
@@ -944,7 +972,9 @@ fig.show()
 
 ### X and Y Axis Tick Marks
 
-What appears on the x and y axes is set by the columns you choose when you create the chart. But the orientation, size, and other aspects of the scales are set with **tick mark** settings. With song titles on an axis, for example, it helps to angle the labels with `fig.update_xaxes(tickangle=45)`. You can adjust many other aspects of the tick marks and labels. Learn more at [Plotly Express](https://plotly.com/python/axes/).
+What appears on the x and y axes is set by the columns you choose when you create the chart. But the orientation, size, and other aspects of the scales are set with **tick mark** settings. With song titles on an axis, for example, it helps to angle the labels with `fig.update_xaxes(tickangle=45)`. You can adjust many other aspects of the tick marks and labels.
+
+Read the [Plotly Express Documentation](https://plotly.com/python/axes/).
 
 <details><summary>Code: Tick Mark Angle</summary>
 
@@ -970,7 +1000,9 @@ fig.show()
 
 ### Hover to Show Data Points
 
-Include a list of `hover_data` columns when you create the chart, and those values appear in a pop-up label when you hover over a point. (Hovering only works in an interactive chart, so there is no picture here: try it in your notebook!) Learn more at [Plotly Express](https://plotly.com/python/hover-text-and-formatting/).
+Include a list of `hover_data` columns when you create the chart, and those values appear in a pop-up label when you hover over a point. (Hovering only works in an interactive chart, so there is no picture here: try it in your notebook!)
+
+Read the [Plotly Express Documentation](https://plotly.com/python/hover-text-and-formatting/).
 
 <details><summary>Code: Hover Data</summary>
 
