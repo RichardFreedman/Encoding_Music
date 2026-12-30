@@ -3756,25 +3756,27 @@ by_album['songwriter_group'].apply(set).reindex(studio_albums)
         <th valign="top">Output:</th>
         <td>
 <pre>album
-Please Please Me                            {McCartney, Lennon &amp; McCartney, Cover, Lennon}
-With the Beatles                         {Lennon &amp; McCartney, McCartney, Harrison, Cove...
-A Hard Day's Night                                 {McCartney, Lennon &amp; McCartney, Lennon}
-Beatles for Sale                            {McCartney, Lennon &amp; McCartney, Cover, Lennon}
-Help!                                                 {McCartney, Harrison, Cover, Lennon}
-Rubber Soul                              {McCartney, Harrison, Lennon &amp; McCartney, Lennon}
-Revolver                                                     {McCartney, Harrison, Lennon}
-Sgt. Pepper's Lonely Hearts Club Band    {McCartney, Harrison, Lennon &amp; McCartney, Lennon}
-Magical Mystery Tour                     {Lennon &amp; McCartney, McCartney, Harrison, Whol...
-The Beatles                                         {Starkey, McCartney, Harrison, Lennon}
-Yellow Submarine                                             {McCartney, Harrison, Lennon}
-Abbey Road                                          {Starkey, McCartney, Harrison, Lennon}
-Let It Be                                             {McCartney, Harrison, Cover, Lennon}
+Please Please Me                            {McCartney, Lennon, Lennon &amp; McCartney, Cover}
+With the Beatles                         {Lennon &amp; McCartney, Lennon, Harrison, McCartn...
+A Hard Day's Night                                 {Lennon, Lennon &amp; McCartney, McCartney}
+Beatles for Sale                            {Cover, Lennon, Lennon &amp; McCartney, McCartney}
+Help!                                                 {McCartney, Lennon, Harrison, Cover}
+Rubber Soul                              {Lennon, Harrison, Lennon &amp; McCartney, McCartney}
+Revolver                                                     {Lennon, Harrison, McCartney}
+Sgt. Pepper's Lonely Hearts Club Band    {Lennon, Harrison, Lennon &amp; McCartney, McCartney}
+Magical Mystery Tour                     {Lennon &amp; McCartney, Lennon, Harrison, Whole B...
+The Beatles                                         {Lennon, Starkey, Harrison, McCartney}
+Yellow Submarine                                             {Lennon, Harrison, McCartney}
+Abbey Road                                          {Lennon, Starkey, Harrison, McCartney}
+Let It Be                                             {Lennon, Harrison, Cover, McCartney}
 Name: songwriter_group, dtype: object</pre>
         </td>
     </tr>
 </table>
 
 > Pandas shortens long cells with `...` when it displays them. To see everything, run `pd.set_option('display.max_colwidth', None)` first.
+>
+> A set has no fixed order, so your output may list the songwriter groups in a different order. Use `.apply(sorted)` instead if you want a sorted list.
 
 ## Grouping the Tidy (Genre) Data
 
